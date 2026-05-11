@@ -28,7 +28,7 @@ import java.util.logging.Logger;
 
 @RestController
 @RequestMapping("/api/v1/movies")
-@CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(origins = "*")
 public class MovieController {
     private final Logger log = Logger.getLogger(MovieController.class.getName());
 
